@@ -1,0 +1,100 @@
+:root {
+  --bg: #f7f5f0;
+  --ink: #26221c;
+  --accent: #5b7c5a;
+  --line: #e3ded3;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.app {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+}
+#new {
+  display: flex;
+  gap: 0.5rem;
+}
+#task {
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  background: #fff;
+}
+#new button {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+.filters {
+  display: flex;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+.filters button {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.filters button.on {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+#list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#list li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 0.5rem;
+}
+#list li.done span {
+  text-decoration: line-through;
+  color: #a8a094;
+}
+#list input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent);
+}
+#list span {
+  flex: 1;
+}
+#list .del {
+  border: 0;
+  background: none;
+  color: #b6ae9f;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.count {
+  color: #8f8779;
+  font-size: 0.9rem;
+}
